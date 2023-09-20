@@ -4,9 +4,9 @@ Metodi e strumenti di gestione informativa digitale delle costruzioni
 
 (Articolo 43)
 
-Articolo
+Articolo 1.
 
-1. 1. Il presente allegato definisce le modalita' e i termini di adozione dei metodi e strumenti di gestione informativa digitale delle costruzioni da utilizzare, in relazione a ogni singolo procedimento tecnico-amministrativo all'interno della stazione appaltante, per l'affidamento e l'esecuzione dei contratti pubblici di lavori, servizi e forniture e volti alla manutenzione e alla gestione dell'intero ciclo di vita del cespite immobiliare o infrastrutturale, fino alla sua dismissione. L'utilizzo di questi metodi e strumenti costituisce parametro di valutazione dei requisiti premianti per la qualificazione delle stazioni appaltanti.
+1. Il presente allegato definisce le modalita' e i termini di adozione dei metodi e strumenti di gestione informativa digitale delle costruzioni da utilizzare, in relazione a ogni singolo procedimento tecnico-amministrativo all'interno della stazione appaltante, per l'affidamento e l'esecuzione dei contratti pubblici di lavori, servizi e forniture e volti alla manutenzione e alla gestione dell'intero ciclo di vita del cespite immobiliare o infrastrutturale, fino alla sua dismissione. L'utilizzo di questi metodi e strumenti costituisce parametro di valutazione dei requisiti premianti per la qualificazione delle stazioni appaltanti.
 
 2. Le stazioni appaltanti, prima di adottare i processi relativi alla gestione informativa digitale delle costruzioni per i singoli procedimenti, indipendentemente dalla fase progettuale e dal relativo valore delle opere, provvedono necessariamente a:
 
