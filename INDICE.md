@@ -166,7 +166,7 @@
 - [Articolo 139. · Contratti secretati](art-139.md)
 - [Titolo VI Le procedure in caso di somma urgenza e di protezione civile](altro/chp_XXIV.md)
 - [Articolo 140. · Procedure in caso di somma urgenza](art-140.md)
-- [Articolo 140-bis · (Procedure di protezione civile).](art-140-bis.md)
+- [Articolo 140-bis · (Procedure di protezione civile)](art-140-bis.md)
 - [LIBRO III DELL'APPALTO NEI SETTORI SPECIALI PARTE I DISPOSIZIONI GENERALI](altro/chp_XXV.md)
 - [Articolo 141. · Ambito e norme applicabili](art-141.md)
 - [Articolo 142. · Joint venture e affidamenti a imprese collegate](art-142.md)
